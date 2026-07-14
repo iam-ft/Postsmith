@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env*)",
+      "Read(**/.env)",
+      "Read(**/.env*)",
+      "Read(secrets/**)",
+      "Read(**/secrets/**)",
+      "Read(~/Desktop/**)",
+      "Read(~/Documents/**)",
+      "Read(~/Downloads/**)",
+      "Read(~/Library/**)",
+      "Read(~/Pictures/**)",
+      "Read(~/Movies/**)",
+      "Bash(rm *)",
+      "Bash(rm -rf *)",
+      "Bash(sudo *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(git push --force*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git branch -D*)",
+      "Bash(git checkout -- *)",
+      "Bash(npm *)",
+      "Bash(cat ~/.ssh/*)",
+      "Bash(cat ~/.zshrc)",
+      "Bash(cat ~/.bash_profile)"
+    ],
+    "ask": [
+      "Bash(python scripts/post_to_x.py *)",
+      "Bash(python scripts/post_to_facebook_page.py *)",
+      "Bash(git push*)"
+    ]
+  }
+}
